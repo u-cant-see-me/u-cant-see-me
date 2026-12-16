@@ -1,6 +1,6 @@
 # Hey, I'm Yash Gupta 👋
 
-I like learning how things work and building projects along the way — from C++ terminal tools to web apps.
+I like learning how things work and building projects along the way in full-stack development and C++ systems.
 
 ### Highlighted Work
 - **[raycaster](https://github.com/yash0g-dev/raycaster)** — 3D terminal raycaster in C++17 with DDA, ANSI 256-color shading, and a live minimap
@@ -15,6 +15,7 @@ I like learning how things work and building projects along the way — from C++
 </p>
 
 ### Connect
+- **Email:** [yashgupta10094@gmail.com](mailto:yashgupta10094@gmail.com)
+- **LinkedIn:** [Yash Gupta](https://www.linkedin.com/in/yash-gupta-154005246/)
 - **GitHub:** [@yash0g-dev](https://github.com/yash0g-dev)
 - **LeetCode:** [yash0g](https://leetcode.com/yash0g)
-- **Email:** [yashgupta10094@gmail.com](mailto:yashgupta10094@gmail.com)
