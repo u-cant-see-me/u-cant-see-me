@@ -1,11 +1,10 @@
 # Hey, I'm Yash Gupta 👋
 
-**Systems, terminals, and full-stack apps — built to run fast.**
-
-I like building everything from C++ terminal renderers and CLI tools to real-time web platforms. Always chasing cleaner code and better performance.
+I like learning how things work and building projects along the way — from C++ terminal tools to web apps.
 
 ### Highlighted Work
 - **[raycaster](https://github.com/yash0g-dev/raycaster)** — 3D terminal raycaster in C++17 with DDA, ANSI 256-color shading, and a live minimap
+- **[CodeRace](https://github.com/yash0g-dev/CodeRace)** — Real-time multiplayer coding race platform
 - **[Stash](https://github.com/yash0g-dev/Stash)** — Lightweight Python CLI for quick terminal file uploads and downloads
 - **[Aura](https://github.com/yash0g-dev/Aura-v2)** — Full-stack TypeScript e-commerce platform
 - **[VibeChat](https://github.com/yash0g-dev/chat)** — Real-time messaging, collaboration, and video chat
